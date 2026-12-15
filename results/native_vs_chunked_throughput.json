@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "approach": "native_control_m1_compiled",
+      "b_mb": 64,
+      "grad_accum": 1,
+      "tok_s": 40002.9,
+      "peak_vram_gb": 64.56,
+      "n_steps": 5,
+      "tokens_per_step": 131072
+    },
+    {
+      "approach": "chunked_post_loop_m8_compiled",
+      "b_mb": 64,
+      "grad_accum": 1,
+      "tok_s": 42006.7,
+      "peak_vram_gb": 67.58,
+      "n_steps": 5,
+      "tokens_per_step": 131072
+    }
+  ],
+  "slowdown_ratio": 0.9523
+}

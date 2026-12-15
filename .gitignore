@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.bin
+*.npy
+*.u16
+*.i32
+.inductor_cache/
+.jax_cache/
+yam_v3_ab/qwen4_donor_16k/
+yam_v3_ab/checkpoints/
+.DS_Store

@@ -1,0 +1,62 @@
+[
+  {
+    "band": "all",
+    "n_windows": 512,
+    "control_loss": 2.997177,
+    "post_loop_loss": 2.995848,
+    "delta_post_minus_ctrl": -0.001329,
+    "paired_se": 0.000684,
+    "t_stat": -1.941,
+    "p_value": 0.05275720781397682
+  },
+  {
+    "band": "lt256",
+    "n_windows": 512,
+    "control_loss": 3.290688,
+    "post_loop_loss": 3.292014,
+    "delta_post_minus_ctrl": 0.001326,
+    "paired_se": 0.001768,
+    "t_stat": 0.75,
+    "p_value": 0.4535403986767754
+  },
+  {
+    "band": "ge256",
+    "n_windows": 512,
+    "control_loss": 2.95525,
+    "post_loop_loss": 2.953542,
+    "delta_post_minus_ctrl": -0.001708,
+    "paired_se": 0.000741,
+    "t_stat": -2.306,
+    "p_value": 0.02152424013244408
+  },
+  {
+    "band": "ge1024",
+    "n_windows": 512,
+    "control_loss": 2.924444,
+    "post_loop_loss": 2.921519,
+    "delta_post_minus_ctrl": -0.002926,
+    "paired_se": 0.00094,
+    "t_stat": -3.113,
+    "p_value": 0.0019556379655103523
+  },
+  {
+    "band": "passkey_n64_acc",
+    "n_windows": 64,
+    "control_loss": 0.8438,
+    "post_loop_loss": 0.8438,
+    "delta_post_minus_ctrl": 0.0,
+    "paired_se": 0.0,
+    "t_stat": 0.0,
+    "p_value": 1.0
+  },
+  {
+    "band": "passkey_n64_nll",
+    "n_windows": 64,
+    "control_loss": 0.2274,
+    "post_loop_loss": 0.3087,
+    "delta_post_minus_ctrl": 0.0813,
+    "paired_se": 0.0,
+    "t_stat": 0.0,
+    "p_value": 1.0
+  }
+]
