@@ -2,6 +2,8 @@
 
 Native, 100% JAX-free **PyTorch/CUDA + Triton** implementation and FLOPs-matched ablation study for **Chunkwise-Recurrent Post-Loop Global MQA** on the **Loom-YAM v3 (`K = 2`)** architecture — part of the modular synthesis line alongside [Yet_Another_Model](https://github.com/xiayicheng3-code/Yet_Another_Model) and [LoomPythia-2.8B-Splice](https://github.com/xiayicheng3-code/LoomPythia-2.8B-Splice).
 
+- **Pretrained Checkpoints (Hugging Face):** [YichengXia/Chunkwise-Recurrent-Transformer-76M-E68M-A103M-N20B](https://huggingface.co/YichengXia/Chunkwise-Recurrent-Transformer-76M-E68M-A103M-N20B) (`control/` and `post_loop/` safetensors + pruned 16K BPE)
+
 ![Loom-YAM v3 K=2 Control vs Post-Loop MQA A/B](figures/yam_v3_k2_mqa_ab.png)
 
 ## Core Question
